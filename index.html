@@ -39,7 +39,10 @@ a{color:var(--teal);text-decoration:none}
 a:hover{text-decoration:underline}
 .serif{font-family:Georgia,"Times New Roman",serif}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.notice{background:#0e1013;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);text-align:center;padding:8px 16px}
+.not-tesla{text-align:center;padding:28px 24px 8px;background:#070708;border-bottom:0}
+.not-tesla p{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-style:italic;font-size:clamp(28px,4.2vw,48px);line-height:1.15;letter-spacing:-.01em;color:#f1f3f6;margin:0}
+.notice{background:#0e1013;border-bottom:1px solid var(--line);border-top:0;font-size:13px;color:var(--mute);text-align:center;padding:8px 16px 14px}
+
 nav{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-weight:700;letter-spacing:.18em;font-size:14px;color:var(--silver);text-transform:uppercase}
@@ -114,6 +117,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 64px;background:#070708;f
 @keyframes dash{to{stroke-dashoffset:-24}}
 @media (prefers-reduced-motion:reduce){.flow-line{animation:none}html{scroll-behavior:auto}}
 @media (max-width:860px){
+ .not-tesla{padding:22px 20px 6px}
  body{font-size:16px}
  section{padding:68px 0}
  .grid2,.grid3{grid-template-columns:1fr;gap:28px}
@@ -138,6 +142,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 64px;background:#070708;f
 </style>
 </head>
 <body>
+<div class="not-tesla"><p>Not a Tesla company?</p></div>
 <div class="notice">Independent proposal, not affiliated with Tesla, Inc. or The Boring Company. <a href="#disclaimer">See disclaimer.</a></div>
 <nav><div class="wrap"><a class="logo" href="#top">Boring<b>Housing</b></a>
 <ul><li><a href="#why">Why</a></li><li><a href="#home">The home</a></li><li><a href="#systems">Systems</a></li><li><a href="#tesla">Tesla</a></li><li><a href="#pace">Pace</a></li><li><a href="#roadmap">First steps</a></li><li><a href="#invite">Invitation</a></li></ul></div></nav>
