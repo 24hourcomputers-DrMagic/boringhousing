@@ -209,6 +209,22 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
  .sticky-dy{right:12px;bottom:12px;padding:13px 22px}
  #dreamForm{padding:28px 20px 22px}
 }
+
+/* --- support --- */
+#support .support-card{background:var(--bg3);border:1px solid var(--line);border-radius:4px;padding:32px 32px 28px;max-width:640px;margin:36px auto 0}
+#support label{display:block;font-size:13px;letter-spacing:.04em;color:var(--silver);margin:0 0 6px;font-weight:600}
+#support .field{margin-top:18px}
+#support .field:first-child{margin-top:0}
+#support select{width:100%;background:#0a0a0b;color:var(--silver);border:1px solid #333840;border-radius:8px;padding:12px 14px;font:inherit;font-size:16px}
+#support select:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+#support .support-btns{margin-top:22px}
+#support .support-note{margin-top:18px;font-size:13.5px;line-height:1.65;color:var(--mute);max-width:none}
+#support-thanks{background:#0e2a28;border:1px solid var(--teal);color:var(--silver);border-radius:8px;padding:14px 18px;margin:0 auto 24px;max-width:640px}
+#support-thanks[hidden]{display:none}
+@media (max-width:860px){
+ #support .support-card{padding:24px 20px 22px}
+ #support .support-btns .btn{width:100%;text-align:center}
+}
 @media (prefers-reduced-motion:reduce){.gallery .g img,.btn.dy,.sticky-dy{transition:none}}
 </style>
 </head>
@@ -218,7 +234,7 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 <div class="notice">Independent proposal, not affiliated with Tesla, Inc. or The Boring Company. <a href="#disclaimer">See disclaimer.</a></div>
 </div>
 <nav><div class="wrap"><a class="logo" href="#top">Boring<b>Housing</b></a>
-<ul><li><a href="#why">Why</a></li><li><a href="#home">The home</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#systems">Systems</a></li><li><a href="#tesla">Tesla</a></li><li><a href="#pace">Pace</a></li><li><a href="#roadmap">First steps</a></li><li><a href="#invite">Invitation</a></li></ul></div></nav>
+<ul><li><a href="#why">Why</a></li><li><a href="#home">The home</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#systems">Systems</a></li><li><a href="#tesla">Tesla</a></li><li><a href="#pace">Pace</a></li><li><a href="#roadmap">First steps</a></li><li><a href="#invite">Invitation</a></li><li><a href="#support">Support</a></li></ul></div></nav>
 
 <header class="hero2" id="top">
 <div class="wrap hero2-grid">
@@ -226,7 +242,7 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 <div class="eyebrow">A proposal for the first pilot home</div>
 <h1>Beneath the earth, a new kind of paradise is waiting.</h1>
 <p class="lede">Sunlit sanctuaries carved into living stone. Luxurious, affordable, and built for the climate we actually face.</p>
-<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a></div>
+<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a><a class="btn g" href="#support">Support this proposal</a></div>
 <p class="micro">Describe your dream home. We'll send you an image of what it could look like within 24 hours.</p>
 </div>
 <div class="bento">
@@ -513,9 +529,49 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <p class="sub">@elonmusk and @boringcompany: we are inviting you to build the first pilot home. You've got the tunnels. We've got the vision. Let's make underground the most desirable address on Earth.</p>
 <div class="btns">
 <button type="button" class="btn dy" data-open-dream>Design yours now</button>
-<a class="btn g" href="https://x.com/intent/post?text=%40elonmusk%20%40boringcompany%2C%20let%27s%20build%20the%20first%20pilot%20home%20together.%20You%20taught%20tunnels%20to%20carry%20us.%20Let%27s%20teach%20them%20to%20cradle%20us.%20https%3A%2F%2Fboringhousing.com" rel="noopener">Share this proposal on X</a></div>
+<a class="btn g" href="https://x.com/intent/post?text=%40elonmusk%20%40boringcompany%2C%20let%27s%20build%20the%20first%20pilot%20home%20together.%20You%20taught%20tunnels%20to%20carry%20us.%20Let%27s%20teach%20them%20to%20cradle%20us.%20https%3A%2F%2Fboringhousing.com" rel="noopener">Share this proposal on X</a>
+<a class="btn g" href="#support">Support this proposal</a></div>
 <p class="foot-src" style="margin:22px auto 0;text-align:center">Reach out via boringhousing.com.</p>
 <p class="close">You taught tunnels to carry us. Let's teach them to cradle us.</p>
+</div></section>
+
+
+<section id="support" class="alt"><div class="wrap">
+<div class="eyebrow">Support Boring Housing</div>
+<h2>Help us take the first step underground.</h2>
+<p class="sub">Choose what to support and a monthly amount, then give by card. You can also make a one-time gift and choose the amount on the next page.</p>
+<p id="support-thanks" hidden role="status">Thank you. Your support for Boring Housing has been received.</p>
+<div class="support-card" data-support-form>
+<div class="field">
+<label for="support-project">What would you like to support?</label>
+<select id="support-project" name="project">
+<option value="needed-most" selected>Wherever it's needed most</option>
+<option value="pilot-home">The first pilot home</option>
+<option value="climate-resilience">Climate-resilient homes</option>
+<option value="energy-independence">Energy independence</option>
+<option value="concept-design">Concept and design</option>
+</select>
+</div>
+<div class="field">
+<label for="support-amount">Monthly commitment</label>
+<select id="support-amount" name="amount">
+<option value="1">$1 / month</option>
+<option value="5">$5 / month</option>
+<option value="10" selected>$10 / month</option>
+<option value="25">$25 / month</option>
+<option value="50">$50 / month</option>
+<option value="100">$100 / month</option>
+<option value="250">$250 / month</option>
+<option value="500">$500 / month</option>
+<option value="1000">$1,000 / month</option>
+</select>
+</div>
+<div class="btns support-btns">
+<a class="btn dy" data-stripe-btn href="https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02?client_reference_id=needed-most__10" target="_blank" rel="noopener">Give monthly with card</a>
+<a class="btn p" data-stripe-once-btn href="https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03?client_reference_id=needed-most__once" target="_blank" rel="noopener">Give once with card</a>
+</div>
+<p class="support-note" role="note">Boring Housing is not a registered charity. Contributions are not tax-deductible and no tax receipts are issued. Monthly card gifts start at $1. On the monthly checkout page, set the quantity to the number of dollars you chose above (the default is $10).</p>
+</div>
 </div></section>
 
 <footer><div class="wrap">
@@ -587,6 +643,42 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
   var sticky=document.getElementById('stickyDy');
   function chk(){ sticky.classList.toggle('show', window.scrollY>600); }
   window.addEventListener('scroll',chk,{passive:true}); chk();
+})();
+</script>
+
+<script>
+(function(){
+  var form=document.querySelector('[data-support-form]');
+  if(!form)return;
+  var project=form.querySelector('select[name=project]');
+  var amount=form.querySelector('select[name=amount]');
+  var stripe=form.querySelector('[data-stripe-btn]');
+  var once=form.querySelector('[data-stripe-once-btn]');
+  var stripeBase='https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02';
+  var onceBase='https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03';
+  function withParams(base,params){
+    try{
+      var u=new URL(base,location.origin);
+      Object.keys(params).forEach(function(k){u.searchParams.set(k,params[k]);});
+      return u.toString();
+    }catch(e){return base;}
+  }
+  function ref(s){return String(s).replace(/[^A-Za-z0-9_-]/g,'_').slice(0,200);}
+  function sync(){
+    if(!project||!amount)return;
+    var pv=project.value,av=amount.value;
+    if(stripe)stripe.href=withParams(stripeBase,{client_reference_id:ref(pv+'__'+av)});
+    if(once)once.href=withParams(onceBase,{client_reference_id:ref(pv+'__once')});
+  }
+  if(project)project.addEventListener('change',sync);
+  if(amount)amount.addEventListener('change',sync);
+  sync();
+  var thanks=document.getElementById('support-thanks');
+  try{
+    if(thanks && /(?:^|[?&])thanks=1(?:&|$)/.test(location.search)){
+      thanks.hidden=false;
+    }
+  }catch(e){}
 })();
 </script>
 </body>
