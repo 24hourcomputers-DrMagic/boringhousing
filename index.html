@@ -225,6 +225,14 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
  #support .support-card{padding:24px 20px 22px}
  #support .support-btns .btn{width:100%;text-align:center}
 }
+
+/* --- QA polish --- */
+.grid2.tight{align-items:start}
+.micro a{color:var(--teal);white-space:nowrap}
+#support .support-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#support .support-btns .btn{padding:15px 28px;border-radius:999px;text-align:center}
+#support .support-btns .btn.p{box-shadow:0 0 0 1px rgba(94,234,212,.35)}
+@media (max-width:860px){.gallery .g:last-child{grid-column:span 2}}
 @media (prefers-reduced-motion:reduce){.gallery .g img,.btn.dy,.sticky-dy{transition:none}}
 </style>
 </head>
@@ -242,8 +250,8 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 <div class="eyebrow">A proposal for the first pilot home</div>
 <h1>Beneath the earth, a new kind of paradise is waiting.</h1>
 <p class="lede">Sunlit sanctuaries carved into living stone. Luxurious, affordable, and built for the climate we actually face.</p>
-<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a><a class="btn g" href="#support">Support this proposal</a></div>
-<p class="micro">Describe your dream home. We'll send you an image of what it could look like within 24 hours.</p>
+<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a></div>
+<p class="micro">Describe your dream home. We'll send you an image of what it could look like within 24 hours. <a href="#support">Support this proposal &rarr;</a></p>
 </div>
 <div class="bento">
 <figure class="b-main"><picture><source srcset="assets/art/home-12-hillside-drivein.webp" type="image/webp"><img src="assets/art/home-12-hillside-drivein.jpg" width="1280" height="720" alt="AI-generated concept: a hillside underground home with a curved drive-in tunnel, a generic electric SUV and a glass front opening to a valley view at golden hour" fetchpriority="high"></picture></figure>
@@ -537,10 +545,10 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 
 
 <section id="support" class="alt"><div class="wrap">
-<div class="eyebrow">Support Boring Housing</div>
+<div class="eyebrow">Support BoringHousing</div>
 <h2>Help us take the first step underground.</h2>
 <p class="sub">Choose what to support and a monthly amount, then give by card. You can also make a one-time gift and choose the amount on the next page.</p>
-<p id="support-thanks" hidden role="status">Thank you. Your support for Boring Housing has been received.</p>
+<p id="support-thanks" hidden role="status">Thank you. Your support for BoringHousing has been received.</p>
 <div class="support-card" data-support-form>
 <div class="field">
 <label for="support-project">What would you like to support?</label>
@@ -570,7 +578,7 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <a class="btn dy" data-stripe-btn href="https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02?client_reference_id=needed-most__10" target="_blank" rel="noopener">Give monthly with card</a>
 <a class="btn p" data-stripe-once-btn href="https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03?client_reference_id=needed-most__once" target="_blank" rel="noopener">Give once with card</a>
 </div>
-<p class="support-note" role="note">Boring Housing is not a registered charity. Contributions are not tax-deductible and no tax receipts are issued. Monthly card gifts start at $1. On the monthly checkout page, set the quantity to the number of dollars you chose above (the default is $10).</p>
+<p class="support-note" role="note">BoringHousing is not a registered charity. Contributions are not tax-deductible and no tax receipts are issued. Monthly card gifts start at $1. On the monthly checkout page, set the quantity to the number of dollars you chose above (the default is $10).</p>
 </div>
 </div></section>
 
