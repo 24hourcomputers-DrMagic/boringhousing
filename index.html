@@ -578,7 +578,7 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <a class="btn dy" data-stripe-btn href="https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02?client_reference_id=needed-most__10" target="_blank" rel="noopener">Give monthly with card</a>
 <a class="btn p" data-stripe-once-btn href="https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03?client_reference_id=needed-most__once" target="_blank" rel="noopener">Give once with card</a>
 </div>
-<p class="support-note" role="note">BoringHousing is not a registered charity. Contributions are not tax-deductible and no tax receipts are issued. Monthly card gifts start at $1. On the monthly checkout page, set the quantity to the number of dollars you chose above (the default is $10).</p>
+<p class="support-note" role="note">BoringHousing is not a registered charity. Contributions are not tax-deductible and no tax receipts are issued. Monthly card gifts start at $1. Choosing an amount opens a checkout for that amount.</p>
 </div>
 </div></section>
 
@@ -664,6 +664,7 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
   var once=form.querySelector('[data-stripe-once-btn]');
   var stripeBase='https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02';
   var onceBase='https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03';
+  var monthlyUrls={"1":"https://buy.stripe.com/28EaEZd7a6Lb7AleN13Nm0g","5":"https://buy.stripe.com/6oU5kFffid9z2g1eN13Nm0h","10":"https://buy.stripe.com/fZu3cx4AE1qRbQBfR53Nm0i","25":"https://buy.stripe.com/9B600l1os0mNg6R9sH3Nm0j","50":"https://buy.stripe.com/8x2bJ3d7ab1rbQB20f3Nm0k","100":"https://buy.stripe.com/aFa14p6IMedD3k56gv3Nm0l","250":"https://buy.stripe.com/7sY8wR8QUb1raMx20f3Nm0m","500":"https://buy.stripe.com/14A9AVaZ28Tj07T5cr3Nm0n","1000":"https://buy.stripe.com/8x2bJ35EIc5vdYJ9sH3Nm0o"};
   function withParams(base,params){
     try{
       var u=new URL(base,location.origin);
@@ -675,7 +676,7 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
   function sync(){
     if(!project||!amount)return;
     var pv=project.value,av=amount.value;
-    if(stripe)stripe.href=withParams(stripeBase,{client_reference_id:ref(pv+'__'+av)});
+    var monthlyBase=(monthlyUrls[av]||stripeBase); if(stripe)stripe.href=withParams(monthlyBase,{client_reference_id:ref(pv+'__'+av)});
     if(once)once.href=withParams(onceBase,{client_reference_id:ref(pv+'__once')});
   }
   if(project)project.addEventListener('change',sync);
