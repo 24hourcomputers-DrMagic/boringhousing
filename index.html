@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://boringhousing.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Concept rendering of an underground luxury home with an indoor pool beneath a skylight light well">
+<meta property="og:image:alt" content="AI-generated concept of a hillside underground home with a drive-in tunnel and valley view">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beneath the earth, a new kind of paradise is waiting.">
 <meta name="twitter:description" content="A proposal for sunlit, climate-resilient underground luxury homes, and an invitation to build the first pilot home.">
@@ -148,6 +148,68 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
  .formula{font-size:12.5px;padding:16px 16px}
  .card{padding:22px}
 }
+
+/* --- art / hero / modal --- */
+.btn{border:0;cursor:pointer;font-family:inherit}
+.btn.g{border:1px solid #3a3f47;background:transparent}
+.btn.dy{background:linear-gradient(135deg,#5eead4,#2dd4bf 55%,#14b8a6);color:#021311;font-weight:800;letter-spacing:.1em;padding:15px 28px;border-radius:999px;box-shadow:0 0 0 1px rgba(94,234,212,.5),0 8px 28px rgba(45,212,191,.38);transition:transform .15s,box-shadow .15s}
+.btn.dy:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #99f6e4,0 12px 36px rgba(45,212,191,.55);text-decoration:none}
+.btn.dy:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero2{padding:56px 0 24px;background:radial-gradient(ellipse at 20% 0%,#0f2a28 0%,#0a0a0b 60%)}
+.hero2-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.hero2 h1{max-width:13ch}
+.micro{font-size:12.5px;color:var(--mute);margin-top:16px;max-width:46ch;line-height:1.5}
+.ai-note{font-size:12px;color:var(--mute);text-align:right;margin-top:14px}
+.bento{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:16/10}
+.bento figure{border-radius:12px;overflow:hidden;border:1px solid var(--line);margin:0;background:var(--bg3)}
+.bento img{width:100%;height:100%;object-fit:cover}
+.b-main{grid-row:1/3}
+.photo,.fig,.card,.video-card,.gallery .g{border-radius:12px}
+.photo img{border-radius:0}
+.grid2.tight{margin-top:28px}
+.banner img{aspect-ratio:21/9;object-fit:cover}
+.dig-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:36px;align-items:stretch}
+.video-card{background:var(--bg3);border:1px solid var(--line);overflow:hidden;margin:0;display:flex;flex-direction:column}
+.video-card video{width:100%;height:100%;min-height:0;aspect-ratio:4/3;object-fit:cover;display:block;background:#0a0a0b}
+.video-card figcaption{font-size:12.5px;color:var(--mute);padding:12px 16px}
+.tbm-col{display:grid;gap:20px}
+.tbm-col .photo img{aspect-ratio:16/9;object-fit:cover}
+.gallery{grid-auto-flow:dense;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:12px;margin-top:40px}
+.gallery .g{position:relative;overflow:hidden;margin:0;border:1px solid var(--line);background:var(--bg3)}
+.gallery .g img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery .g:hover img{transform:scale(1.04)}
+.gallery .g.wide{grid-column:span 2}
+.gallery .g.tall{grid-row:span 2}
+.gallery .g figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:12.5px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent)}
+.sticky-dy{position:fixed;right:20px;bottom:20px;z-index:30;opacity:0;transform:translateY(20px);pointer-events:none}
+.sticky-dy.show{opacity:1;transform:none;pointer-events:auto}
+.sticky-dy.show:hover{transform:translateY(-2px)}
+dialog#dreamModal{border:1px solid #2f343b;background:#101114;color:var(--silver);border-radius:16px;padding:0;width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;margin:auto;box-shadow:0 30px 90px rgba(0,0,0,.7)}
+dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)}
+#dreamForm{padding:32px 30px 26px;position:relative}
+#dreamForm h2{font-size:30px;max-width:none}
+#dreamForm label{display:block;font-size:13px;letter-spacing:.04em;color:var(--silver);margin:18px 0 6px;font-weight:600}
+#dreamForm .req{color:var(--mute);font-weight:400}
+#dreamForm input[type=text],#dreamForm input[type=email],#dreamForm textarea{width:100%;background:#0a0a0b;color:var(--silver);border:1px solid #333840;border-radius:8px;padding:12px 14px;font:inherit;font-size:16px}
+#dreamForm textarea{min-height:150px;resize:vertical}
+#dreamForm input:focus,#dreamForm textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.m-actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.err{color:#ff9d9d;font-size:14px;margin-top:14px}
+.x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--mute);font-size:30px;line-height:1;cursor:pointer;padding:6px 10px}
+.x:hover{color:#fff}
+@media (max-width:860px){
+ .hero2{padding:36px 0 16px}
+ .hero2-grid{grid-template-columns:1fr;gap:28px}
+ .hero2 h1{max-width:none}
+ .ai-note{text-align:left}
+ .dig-grid{grid-template-columns:1fr}
+ .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+ .gallery .g.wide{grid-column:span 2}
+ .gallery .g.tall{grid-row:span 1}
+ .sticky-dy{right:12px;bottom:12px;padding:13px 22px}
+ #dreamForm{padding:28px 20px 22px}
+}
+@media (prefers-reduced-motion:reduce){.gallery .g img,.btn.dy,.sticky-dy{transition:none}}
 </style>
 </head>
 <body>
@@ -156,21 +218,46 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 <div class="notice">Independent proposal, not affiliated with Tesla, Inc. or The Boring Company. <a href="#disclaimer">See disclaimer.</a></div>
 </div>
 <nav><div class="wrap"><a class="logo" href="#top">Boring<b>Housing</b></a>
-<ul><li><a href="#why">Why</a></li><li><a href="#home">The home</a></li><li><a href="#systems">Systems</a></li><li><a href="#tesla">Tesla</a></li><li><a href="#pace">Pace</a></li><li><a href="#roadmap">First steps</a></li><li><a href="#invite">Invitation</a></li></ul></div></nav>
+<ul><li><a href="#why">Why</a></li><li><a href="#home">The home</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#systems">Systems</a></li><li><a href="#tesla">Tesla</a></li><li><a href="#pace">Pace</a></li><li><a href="#roadmap">First steps</a></li><li><a href="#invite">Invitation</a></li></ul></div></nav>
 
-<header class="hero" id="top">
-<picture><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="Concept rendering of a luxury underground home with an indoor pool and a skylight light well" width="1280" height="720" fetchpriority="high"></picture>
-<div class="wrap">
+<header class="hero2" id="top">
+<div class="wrap hero2-grid">
+<div class="hero2-copy">
 <div class="eyebrow">A proposal for the first pilot home</div>
 <h1>Beneath the earth, a new kind of paradise is waiting.</h1>
 <p class="lede">Sunlit sanctuaries carved into living stone. Luxurious, affordable, and built for the climate we actually face.</p>
-<div class="btns"><a class="btn p" href="#invite">Build the first pilot home</a><a class="btn g" href="#home">Step inside</a></div>
+<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a></div>
+<p class="micro">Describe your dream home. We'll send you an image of what it could look like within 24 hours.</p>
 </div>
+<div class="bento">
+<figure class="b-main"><picture><source srcset="assets/art/home-12-hillside-drivein.webp" type="image/webp"><img src="assets/art/home-12-hillside-drivein.jpg" width="1280" height="720" alt="AI-generated concept: a hillside underground home with a curved drive-in tunnel, a generic electric SUV and a glass front opening to a valley view at golden hour" fetchpriority="high"></picture></figure>
+<figure class="b-s1"><picture><source srcset="assets/art/home-01-concrete-lightwell.webp" type="image/webp"><img src="assets/art/home-01-concrete-lightwell.jpg" width="1280" height="720" alt="AI-generated concept: a minimalist concrete underground living room with sunlight pouring through an acrylic light well onto an olive tree and low sofas"></picture></figure>
+<figure class="b-s2"><picture><source srcset="assets/art/tbm-teal.webp" type="image/webp"><img src="assets/art/tbm-teal.jpg" width="1152" height="864" alt="AI-generated cartoon of a friendly teal and silver tunnel boring machine beside a tunnel leading to a tiny underground home"></picture></figure>
+</div>
+</div>
+<p class="wrap ai-note">Images and video on this site are AI-generated illustrative concepts, not photographs of built homes.</p>
 </header>
+
+<section id="dig" class="alt"><div class="wrap">
+<div class="eyebrow">How it begins</div>
+<h2>Dig it. Then live in it.</h2>
+<p class="sub">An illustrative, original cartoon of a compact electric boring machine at work: the quiet first step of every home below the surface.</p>
+<div class="dig-grid">
+<figure class="video-card">
+<video autoplay muted loop playsinline preload="metadata" poster="assets/video/tbm-poster.jpg" aria-label="Looping animation of a cartoon electric tunnel boring machine digging through layered soil" width="960" height="720"><source src="assets/video/tbm-loop.mp4" type="video/mp4"></video>
+<figcaption>AI-generated illustrative animation. An original cartoon machine, not a real product.</figcaption>
+</figure>
+<div class="tbm-col">
+<figure class="photo"><picture><source srcset="assets/art/tbm-front.webp" type="image/webp"><img src="assets/art/tbm-front.jpg" width="1152" height="864" alt="AI-generated cartoon of an original compact electric tunnel boring machine, front view, with a silver cutterhead and teal glowing lights" loading="lazy" decoding="async"></picture><figcaption>Original cartoon concept, front view.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/tbm-cutter.webp" type="image/webp"><img src="assets/art/tbm-cutter.jpg" width="1152" height="864" alt="AI-generated close-up of a cartoon tunnel boring machine cutterhead with teal glowing cutter discs" loading="lazy" decoding="async"></picture><figcaption>The cutterhead, up close. AI-generated, illustrative.</figcaption></figure>
+</div>
+</div>
+</div></section>
 
 <section id="why"><div class="wrap">
 <div class="eyebrow">Sustainability is not a feature. It is the reason.</div>
 <h2>The map of where we can safely live is being redrawn.</h2>
+<figure class="photo banner" style="margin-top:36px"><picture><source srcset="assets/art/home-11-prairie-entrance.webp" type="image/webp"><img src="assets/art/home-11-prairie-entrance.jpg" width="1280" height="720" alt="AI-generated concept: a grass-roofed prairie earth-berm home at sunrise with a stone courtyard and dining table" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: an earth-berm home that disappears into the prairie.</figcaption></figure>
 <div class="grid2">
 <div class="copy">
 <p>Fires, floods, heat domes and storms are redrawing the map of where we can safely live. This isn't a nice-to-have. It is the question that every home built from here on must answer.</p>
@@ -192,12 +279,16 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 <h2>Light, water, stone and silence.</h2>
 <p class="sub">An indoor pool shimmers under natural light. Acrylic light wells frame open sky, gardens and stars. Fiber optics carry real sunlight into every hidden room. A view as beautiful as any penthouse, from below.</p>
 <div class="grid2">
-<figure class="photo"><picture><source srcset="assets/pool.webp" type="image/webp"><img src="assets/pool.jpg" loading="lazy" width="1280" height="720" alt="Concept rendering of an underground indoor pool beneath an angled acrylic skylight showing trees and sky"></picture><figcaption>Concept rendering (AI-generated, illustrative). An indoor pool beneath an acrylic light well.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/home-03-mediterranean-pool.webp" type="image/webp"><img src="assets/art/home-03-mediterranean-pool.jpg" width="1280" height="720" alt="AI-generated concept: a whitewashed Mediterranean underground villa with arches, terracotta floors, lemon trees and an indoor lap pool under a skylight" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: an indoor pool under a skylight, in whitewash and terracotta.</figcaption></figure>
 <div class="copy">
 <p><strong>Indoor pool under natural light.</strong> Water that glows teal by day, lit by the sky above and by fiber-optic starlight at night.</p>
 <p><strong>Views through acrylic light wells.</strong> Sky, gardens and stars, framed in precise geometry, with the quiet of the earth all around.</p>
 <p><strong>All the amenities of modern luxury.</strong> Spa, home theatre, wine cellar, sunlit courtyards, smart everything. A sanctuary, never a bunker.</p>
 </div>
+</div>
+<div class="grid2 tight">
+<figure class="photo"><picture><source srcset="assets/art/home-01-concrete-lightwell.webp" type="image/webp"><img src="assets/art/home-01-concrete-lightwell.jpg" width="1280" height="720" alt="AI-generated concept: a minimalist concrete underground living room with sunlight pouring through an acrylic light well onto an olive tree and low sofas" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: a living room under an acrylic light well.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/home-04-japanese-spa.webp" type="image/webp"><img src="assets/art/home-04-japanese-spa.jpg" width="1280" height="720" alt="AI-generated concept: a Japanese-inspired earth-sheltered spa with a stone soaking tub, shoji screens and a moss garden seen through an acrylic light well" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: a spa that looks up at the sky through a light well.</figcaption></figure>
 </div>
 </div></section>
 
@@ -205,6 +296,10 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 <div class="eyebrow">The technology stack</div>
 <h2>Four systems. One quiet, self-sufficient home.</h2>
 <p class="sub">Geothermal for warmth and cool, fiber optics and acrylic for daylight, solar and storage for power. Illustrative diagrams, not engineering drawings.</p>
+<div class="grid2 tight">
+<figure class="photo"><picture><source srcset="assets/art/home-08-alpine-bedroom.webp" type="image/webp"><img src="assets/art/home-08-alpine-bedroom.jpg" width="1280" height="720" alt="AI-generated concept: an alpine stone bedroom with fiber-optic points of light across a dark timber ceiling and a window slot onto snowy peaks" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: fiber-optic daylight points across a bedroom ceiling.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/home-09-coastal-kitchen.webp" type="image/webp"><img src="assets/art/home-09-coastal-kitchen.jpg" width="1280" height="720" alt="AI-generated concept: a coastal cliff-embedded home at sunset with an infinity edge, a marble kitchen island and an ocean horizon" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept: a home carved into a coastal cliff, powered by sun and stored energy.</figcaption></figure>
+</div>
 
 <div class="grid2">
 <div class="copy"><h3 class="serif" style="font-weight:400;font-size:28px;color:#f1f3f6;margin-bottom:12px">Geothermal: warmth rising from the earth itself</h3>
@@ -295,7 +390,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 <h2>Glide your Tesla down a tunnel, straight into your home.</h2>
 <p class="sub">No driveway, no weather, no wait. Just a soft hum and the glow of home.</p>
 <div class="grid2">
-<figure class="photo"><picture><source srcset="assets/garage.webp" type="image/webp"><img src="assets/garage.jpg" loading="lazy" width="1280" height="720" alt="Concept rendering of a curved lit tunnel leading to an underground home garage with an electric car, a pickup truck and a wall battery"></picture><figcaption>Concept rendering (AI-generated, illustrative, generic vehicles). A tunnel-fed drive-in garage.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/home-10-urban-garage.webp" type="image/webp"><img src="assets/art/home-10-urban-garage.jpg" width="1280" height="720" alt="AI-generated concept: a sleek urban underground garage with a generic electric sedan, teal LED lines and a glass wall onto a lit courtyard garden" loading="lazy" decoding="async"></picture><figcaption>AI-generated illustrative concept (generic vehicle, no brand badges): a drive-in garage beside a courtyard garden.</figcaption></figure>
 <figure class="fig">
 <svg viewBox="0 0 560 360" role="img" aria-labelledby="g5t"><title id="g5t">Cross-section of a descending tunnel from the surface to an underground garage and home</title>
 <rect width="560" height="360" fill="#0d0f12"/>
@@ -369,6 +464,27 @@ usable floor width ≈ 8 ft (assumption: 12 ft bore, flat floor set 1.5 ft above
 Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced figures. A pace stated as a design target or goal has not necessarily been demonstrated.</p>
 </div></section>
 
+<section id="gallery"><div class="wrap">
+<div class="eyebrow">A gallery of possibilities</div>
+<h2>Twelve ways to live below.</h2>
+<p class="sub">Desert, forest, coast, mountain, prairie, snow and city. Every setting, one idea: a home held by the earth and open to the sky. All images are AI-generated illustrative concepts.</p>
+<div class="gallery">
+<figure class="g wide"><picture><source srcset="assets/art/home-01-concrete-lightwell.webp" type="image/webp"><img src="assets/art/home-01-concrete-lightwell.jpg" width="1280" height="720" alt="AI-generated concept: a minimalist concrete underground living room with sunlight pouring through an acrylic light well onto an olive tree and low sofas" loading="lazy" decoding="async"></picture><figcaption>Concrete, light well</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-02-timber-forest.webp" type="image/webp"><img src="assets/art/home-02-timber-forest.jpg" width="1280" height="720" alt="AI-generated concept: a warm timber and stone earth-sheltered living room with a fireplace and a glass wall opening to a pine forest" loading="lazy" decoding="async"></picture><figcaption>Timber, forest</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-03-mediterranean-pool.webp" type="image/webp"><img src="assets/art/home-03-mediterranean-pool.jpg" width="1280" height="720" alt="AI-generated concept: a whitewashed Mediterranean underground villa with arches, terracotta floors, lemon trees and an indoor lap pool under a skylight" loading="lazy" decoding="async"></picture><figcaption>Mediterranean pool</figcaption></figure>
+<figure class="g tall"><picture><source srcset="assets/art/home-04-japanese-spa.webp" type="image/webp"><img src="assets/art/home-04-japanese-spa.jpg" width="1280" height="720" alt="AI-generated concept: a Japanese-inspired earth-sheltered spa with a stone soaking tub, shoji screens and a moss garden seen through an acrylic light well" loading="lazy" decoding="async"></picture><figcaption>Japanese spa</figcaption></figure>
+<figure class="g wide"><picture><source srcset="assets/art/home-05-desert-cellar.webp" type="image/webp"><img src="assets/art/home-05-desert-cellar.jpg" width="1280" height="720" alt="AI-generated concept: a desert adobe-modern home in a red sandstone mesa with a lit arched wine cellar and a cactus garden light well above" loading="lazy" decoding="async"></picture><figcaption>Desert wine cellar</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-06-nordic-library.webp" type="image/webp"><img src="assets/art/home-06-nordic-library.jpg" width="1280" height="720" alt="AI-generated concept: a snow-covered Nordic grass-roof earth-sheltered home glowing at blue hour with a library and a fjord view" loading="lazy" decoding="async"></picture><figcaption>Nordic library</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-07-tropical-pool.webp" type="image/webp"><img src="assets/art/home-07-tropical-pool.jpg" width="1280" height="720" alt="AI-generated concept: a tropical earth-sheltered villa under a green roof of ferns and orchids with a sunken pool and a misty rainforest view" loading="lazy" decoding="async"></picture><figcaption>Tropical pool</figcaption></figure>
+<figure class="g wide"><picture><source srcset="assets/art/home-08-alpine-bedroom.webp" type="image/webp"><img src="assets/art/home-08-alpine-bedroom.jpg" width="1280" height="720" alt="AI-generated concept: an alpine stone bedroom with fiber-optic points of light across a dark timber ceiling and a window slot onto snowy peaks" loading="lazy" decoding="async"></picture><figcaption>Alpine bedroom</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-09-coastal-kitchen.webp" type="image/webp"><img src="assets/art/home-09-coastal-kitchen.jpg" width="1280" height="720" alt="AI-generated concept: a coastal cliff-embedded home at sunset with an infinity edge, a marble kitchen island and an ocean horizon" loading="lazy" decoding="async"></picture><figcaption>Coastal kitchen</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-10-urban-garage.webp" type="image/webp"><img src="assets/art/home-10-urban-garage.jpg" width="1280" height="720" alt="AI-generated concept: a sleek urban underground garage with a generic electric sedan, teal LED lines and a glass wall onto a lit courtyard garden" loading="lazy" decoding="async"></picture><figcaption>Urban garage</figcaption></figure>
+<figure class="g"><picture><source srcset="assets/art/home-11-prairie-entrance.webp" type="image/webp"><img src="assets/art/home-11-prairie-entrance.jpg" width="1280" height="720" alt="AI-generated concept: a grass-roofed prairie earth-berm home at sunrise with a stone courtyard and dining table" loading="lazy" decoding="async"></picture><figcaption>Prairie entrance</figcaption></figure>
+<figure class="g "><picture><source srcset="assets/art/home-12-hillside-drivein.webp" type="image/webp"><img src="assets/art/home-12-hillside-drivein.jpg" width="1280" height="720" alt="AI-generated concept: a hillside underground home with a curved drive-in tunnel, a generic electric SUV and a glass front opening to a valley view at golden hour" loading="lazy" decoding="async"></picture><figcaption>Hillside drive-in</figcaption></figure>
+</div>
+<div class="btns" style="justify-content:center;margin-top:36px"><button type="button" class="btn dy" data-open-dream>Design yours now</button></div>
+</div></section>
+
 <section id="roadmap"><div class="wrap">
 <div class="eyebrow">First steps</div>
 <h2>From a single idea to the first address underground.</h2>
@@ -396,8 +512,8 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <h2>Let's build the first pilot home together.</h2>
 <p class="sub">@elonmusk and @boringcompany: we are inviting you to build the first pilot home. You've got the tunnels. We've got the vision. Let's make underground the most desirable address on Earth.</p>
 <div class="btns">
-<a class="btn p" href="https://x.com/intent/post?text=%40elonmusk%20%40boringcompany%2C%20let%27s%20build%20the%20first%20pilot%20home%20together.%20You%20taught%20tunnels%20to%20carry%20us.%20Let%27s%20teach%20them%20to%20cradle%20us.%20https%3A%2F%2Fboringhousing.com" rel="noopener">Share this proposal on X</a>
-<a class="btn g" href="#top">Back to the beginning</a></div>
+<button type="button" class="btn dy" data-open-dream>Design yours now</button>
+<a class="btn g" href="https://x.com/intent/post?text=%40elonmusk%20%40boringcompany%2C%20let%27s%20build%20the%20first%20pilot%20home%20together.%20You%20taught%20tunnels%20to%20carry%20us.%20Let%27s%20teach%20them%20to%20cradle%20us.%20https%3A%2F%2Fboringhousing.com" rel="noopener">Share this proposal on X</a></div>
 <p class="foot-src" style="margin:22px auto 0;text-align:center">Reach out via boringhousing.com.</p>
 <p class="close">You taught tunnels to carry us. Let's teach them to cradle us.</p>
 </div></section>
@@ -407,7 +523,71 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <h3>Disclaimer</h3>
 <p>BoringHousing.com is an independent concept and proposal by its owner. BoringHousing.com and its owner are not affiliated with, endorsed by, sponsored by, or otherwise legally connected to Tesla, Inc., The Boring Company, SpaceX, Elon Musk, or any of their subsidiaries or affiliates. Tesla, Powerwall, Cybertruck, Solar Roof, Prufrock, The Boring Company and related names, marks and logos are trademarks of their respective owners and are referenced solely for descriptive and illustrative purposes; no claim of ownership or partnership is made. Renderings, figures and estimates are illustrative concepts, not offers, commitments or guarantees. It is our sincere intention to build with, and seek a partnership with, Tesla and The Boring Company in the near future.</p>
 </div>
-<p class="fine">© 2026 BoringHousing.com. Images are AI-generated concept renderings. No third-party logos are used on this site.</p>
+<p class="fine">© 2026 BoringHousing.com. Images and video are AI-generated illustrative concepts and are not photographs of built homes. The cartoon machine is an original design. No third-party logos are used on this site.</p>
 </div></footer>
+
+<button type="button" class="btn dy sticky-dy" id="stickyDy" data-open-dream aria-haspopup="dialog">Design yours now</button>
+
+<dialog id="dreamModal" aria-labelledby="dreamTitle" aria-describedby="dreamDesc">
+<form id="dreamForm" method="dialog" novalidate>
+<button type="button" class="x" data-close-dream aria-label="Close">&times;</button>
+<div id="dreamFormView">
+<h2 id="dreamTitle">Describe your dream home</h2>
+<p id="dreamDesc" class="sub">Tell us what you imagine. You'll receive an image of what it could look like within 24 hours.</p>
+<label for="dName">Your name</label>
+<input id="dName" name="name" type="text" autocomplete="name" maxlength="120">
+<label for="dEmail">Email <span class="req">(required, so we can send your image)</span></label>
+<input id="dEmail" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="dError">
+<label for="dMsg">Describe your dream home</label>
+<textarea id="dMsg" name="message" rows="6" maxlength="3000" placeholder="Setting, style, rooms, pool, garage, view, mood&hellip;"></textarea>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;height:0;width:0" aria-hidden="true">
+<p id="dError" class="err" role="alert" hidden></p>
+<div class="m-actions"><button type="submit" class="btn dy" id="dSubmit">Submit</button><button type="button" class="btn g" data-close-dream>Cancel</button></div>
+<p class="micro">Images are AI-generated illustrative concepts. Your details are used only to send your image.</p>
+</div>
+<div id="dreamThanks" hidden tabindex="-1">
+<h2>Thank you!</h2>
+<p class="sub">Your dream home request is in. Watch your inbox: your image should arrive within 24 hours.</p>
+<div class="m-actions"><button type="button" class="btn p" data-close-dream>Close</button></div>
+</div>
+</form>
+</dialog>
+
+<script>
+(function(){
+  var OWNER_FORM_ENDPOINT = "https://formsubmit.co/ajax/theverybestcompany@gmail.com";
+  var dlg=document.getElementById('dreamModal'), form=document.getElementById('dreamForm');
+  var view=document.getElementById('dreamFormView'), thanks=document.getElementById('dreamThanks');
+  var err=document.getElementById('dError'), btn=document.getElementById('dSubmit'), last=null;
+  function open(e){ last=document.activeElement; view.hidden=false; thanks.hidden=true; err.hidden=true;
+    if(dlg.showModal){dlg.showModal();}else{dlg.setAttribute('open','');}
+    setTimeout(function(){document.getElementById('dName').focus();},30); }
+  function close(){ if(dlg.close){dlg.close();}else{dlg.removeAttribute('open');} if(last&&last.focus){last.focus();} }
+  document.querySelectorAll('[data-open-dream]').forEach(function(b){b.addEventListener('click',open);});
+  dlg.querySelectorAll('[data-close-dream]').forEach(function(b){b.addEventListener('click',close);});
+  dlg.addEventListener('click',function(e){ if(e.target===dlg){close();} });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); err.hidden=true;
+    var email=form.email.value.trim();
+    if(!email||!form.email.checkValidity()){ err.textContent='Please enter a valid email address so we can send your image.'; err.hidden=false; form.email.focus(); return; }
+    if(form._honey.value){ view.hidden=true; thanks.hidden=false; return; }
+    btn.disabled=true; var old=btn.textContent; btn.textContent='Sending\u2026';
+    var payload={name:form.name.value.trim()||'(not given)',email:email,message:form.message.value.trim()||'(no description)',
+      _subject:'New dream home request \u2013 boringhousing.com',_template:'table',_captcha:'false',_honey:''};
+    fetch(OWNER_FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(x){
+        var okFlag = x.ok && (x.j.success===true||x.j.success==='true'||x.j.success===undefined);
+        if(okFlag){ view.hidden=true; thanks.hidden=false; form.reset(); thanks.focus(); }
+        else{ throw new Error((x.j&&x.j.message)||'failed'); }
+      })
+      .catch(function(){ err.textContent='Sorry, that did not go through. Please check your connection and try again in a moment.'; err.hidden=false; })
+      .then(function(){ btn.disabled=false; btn.textContent=old; });
+  });
+  var sticky=document.getElementById('stickyDy');
+  function chk(){ sticky.classList.toggle('show', window.scrollY>600); }
+  window.addEventListener('scroll',chk,{passive:true}); chk();
+})();
+</script>
 </body>
 </html>
