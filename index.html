@@ -117,6 +117,11 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 #disclaimer{max-width:92ch;line-height:1.7}
 #disclaimer h3{color:var(--silver);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px;font-weight:600}
 .fine{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+#credits{max-width:92ch;line-height:1.7;margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+#credits h3{color:var(--silver);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px;font-weight:600}
+#credits ul{margin:0;padding:0;list-style:none}
+#credits li{margin:0 0 10px}
+#credits a{color:#9fdcd3}
 .flow-line{stroke-dasharray:6 6;animation:dash 1.6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-24}}
 @media (prefers-reduced-motion:reduce){.flow-line{animation:none}html{scroll-behavior:auto}}
@@ -171,6 +176,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:#070708;f
 .dig-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:36px;align-items:stretch}
 .video-card{background:var(--bg3);border:1px solid var(--line);overflow:hidden;margin:0;display:flex;flex-direction:column}
 .video-card video{width:100%;height:100%;min-height:0;aspect-ratio:4/3;object-fit:cover;display:block;background:#0a0a0b}
+.video-card picture,.video-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#0a0a0b}
 .video-card figcaption{font-size:12.5px;color:var(--mute);padding:12px 16px}
 .tbm-col{display:grid;gap:20px}
 .tbm-col .photo img{aspect-ratio:16/9;object-fit:cover}
@@ -256,24 +262,24 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 <div class="bento">
 <figure class="b-main"><picture><source srcset="assets/art/home-12-hillside-drivein.webp" type="image/webp"><img src="assets/art/home-12-hillside-drivein.jpg" width="1280" height="720" alt="AI-generated concept: a hillside underground home with a curved drive-in tunnel, a generic electric SUV and a glass front opening to a valley view at golden hour" fetchpriority="high"></picture></figure>
 <figure class="b-s1"><picture><source srcset="assets/art/home-01-concrete-lightwell.webp" type="image/webp"><img src="assets/art/home-01-concrete-lightwell.jpg" width="1280" height="720" alt="AI-generated concept: a minimalist concrete underground living room with sunlight pouring through an acrylic light well onto an olive tree and low sofas"></picture></figure>
-<figure class="b-s2"><picture><source srcset="assets/art/tbm-teal.webp" type="image/webp"><img src="assets/art/tbm-teal.jpg" width="1152" height="864" alt="AI-generated cartoon of a friendly teal and silver tunnel boring machine beside a tunnel leading to a tiny underground home"></picture></figure>
+<figure class="b-s2"><picture><source srcset="assets/art/tbm-cutterhead-display.webp" type="image/webp"><img src="assets/art/tbm-cutterhead-display.jpg" width="1600" height="1200" alt="Photograph of a real tunnel boring machine cutting shield, with rusted cutter teeth on a steel face, against a blue sky"></picture></figure>
 </div>
 </div>
-<p class="wrap ai-note">Images and video on this site are AI-generated illustrative concepts, not photographs of built homes.</p>
+<p class="wrap ai-note">Home images are AI-generated concepts, not photographs of built homes. Machinery photographs are real equipment, credited below.</p>
 </header>
 
 <section id="dig" class="alt"><div class="wrap">
 <div class="eyebrow">How it begins</div>
 <h2>Dig it. Then live in it.</h2>
-<p class="sub">An illustrative, original cartoon of a compact electric boring machine at work: the quiet first step of every home below the surface.</p>
+<p class="sub">Photographs of real tunnel boring machines — one at work, one at a tunnel breakthrough, and a close look at the cutter discs. This is the kind of engineering that would come first. These are existing machines, not a BoringHousing product.</p>
 <div class="dig-grid">
 <figure class="video-card">
-<video autoplay muted loop playsinline preload="metadata" poster="assets/video/tbm-poster.jpg" aria-label="Looping animation of a cartoon electric tunnel boring machine digging through layered soil" width="960" height="720"><source src="assets/video/tbm-loop.mp4" type="video/mp4"></video>
-<figcaption>AI-generated illustrative animation. An original cartoon machine, not a real product.</figcaption>
+<picture><source srcset="assets/art/tbm-breakthrough-yucca.webp" type="image/webp"><img src="assets/art/tbm-breakthrough-yucca.jpg" width="1221" height="916" alt="Photograph of a real tunnel boring machine cutterhead emerging from the rock face at Yucca Mountain, Nevada" loading="lazy" decoding="async"></picture>
+<figcaption>A tunnel boring machine breaking into daylight at Yucca Mountain, Nevada. U.S. Department of Energy photograph.</figcaption>
 </figure>
 <div class="tbm-col">
-<figure class="photo"><picture><source srcset="assets/art/tbm-front.webp" type="image/webp"><img src="assets/art/tbm-front.jpg" width="1152" height="864" alt="AI-generated cartoon of an original compact electric tunnel boring machine, front view, with a silver cutterhead and teal glowing lights" loading="lazy" decoding="async"></picture><figcaption>Original cartoon concept, front view.</figcaption></figure>
-<figure class="photo"><picture><source srcset="assets/art/tbm-cutter.webp" type="image/webp"><img src="assets/art/tbm-cutter.jpg" width="1152" height="864" alt="AI-generated close-up of a cartoon tunnel boring machine cutterhead with teal glowing cutter discs" loading="lazy" decoding="async"></picture><figcaption>The cutterhead, up close. AI-generated, illustrative.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/tbm-front-breakthrough.webp" type="image/webp"><img src="assets/art/tbm-front-breakthrough.jpg" width="1600" height="900" alt="Photograph of a real tunnel boring machine cutterhead at a subway tunnel breakthrough, seen from the front among broken rock" loading="lazy" decoding="async"></picture><figcaption>Front view: a tunnel boring machine at a New York City subway breakthrough, 2011.</figcaption></figure>
+<figure class="photo"><picture><source srcset="assets/art/tbm-cutter-discs.webp" type="image/webp"><img src="assets/art/tbm-cutter-discs.jpg" width="1600" height="900" alt="Close-up photograph of the worn cutter discs on a real tunnel boring machine that helped bore the Gotthard Base Tunnel" loading="lazy" decoding="async"></picture><figcaption>The cutterhead, up close: worn discs from a machine used on the Gotthard Base Tunnel.</figcaption></figure>
 </div>
 </div>
 </div></section>
@@ -587,7 +593,17 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <h3>Disclaimer</h3>
 <p>BoringHousing.com is an independent concept and proposal by its owner. BoringHousing.com and its owner are not affiliated with, endorsed by, sponsored by, or otherwise legally connected to Tesla, Inc., The Boring Company, SpaceX, Elon Musk, or any of their subsidiaries or affiliates. Tesla, Powerwall, Cybertruck, Solar Roof, Prufrock, The Boring Company and related names, marks and logos are trademarks of their respective owners and are referenced solely for descriptive and illustrative purposes; no claim of ownership or partnership is made. Renderings, figures and estimates are illustrative concepts, not offers, commitments or guarantees. It is our sincere intention to build with, and seek a partnership with, Tesla and The Boring Company in the near future.</p>
 </div>
-<p class="fine">© 2026 BoringHousing.com. Images and video are AI-generated illustrative concepts and are not photographs of built homes. The cartoon machine is an original design. No third-party logos are used on this site.</p>
+<div id="credits">
+<h3>Machinery photo credits</h3>
+<p>The photographs below are of real tunnel boring equipment, shown for context only. They are not BoringHousing products, and their owners, operators and photographers are not affiliated with this site. Home images elsewhere on this page remain AI-generated concepts. Changes to the machinery photos, where noted, are a crop, a resize and a light contrast and sharpness adjustment for the web.</p>
+<ul>
+<li>Hero cutting shield: photograph by Syced, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a>. Source: <a href="https://commons.wikimedia.org/wiki/File:Tunnel_drill_cutting_shield_at_Umihotaru_Parking_Area.jpg" rel="noopener">Wikimedia Commons</a> (Umihotaru Parking Area, Kisarazu, Japan).</li>
+<li>Machine at Yucca Mountain: photograph by the U.S. Department of Energy, public domain. Source: <a href="https://commons.wikimedia.org/wiki/File:Ym_14452_300dpi.jpg" rel="noopener">Wikimedia Commons</a>. Cropped to focus on the machine.</li>
+<li>Front view, subway breakthrough: photograph by the Metropolitan Transportation Authority of the State of New York, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. Source: <a href="https://commons.wikimedia.org/wiki/File:SAS_7631_(6173506186).jpg" rel="noopener">Wikimedia Commons</a> (Second Avenue Subway, 2011). Cropped, resized and lightly adjusted.</li>
+<li>Cutter discs: photograph by Marcel Grieder, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a>. Source: <a href="https://commons.wikimedia.org/wiki/File:Used_Drill_Head_of_a_TBM_(Tunnelbohrmaschine)_VI.jpg" rel="noopener">Wikimedia Commons</a> (a drill head used on the Gotthard Base Tunnel, displayed at Pollegio, Switzerland). Cropped, resized and lightly adjusted.</li>
+</ul>
+</div>
+<p class="fine">© 2026 BoringHousing.com. Home images are AI-generated illustrative concepts and are not photographs of built homes. Machinery photographs are of real equipment, credited above, and are not products of BoringHousing. No third-party logos are used on this site.</p>
 </div></footer>
 
 <button type="button" class="btn dy sticky-dy" id="stickyDy" data-open-dream aria-haspopup="dialog">Design yours now</button>
