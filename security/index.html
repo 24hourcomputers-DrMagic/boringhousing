@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security self-assessment (not a certification) | BoringHousing</title>
+<meta name="description" content="A dated self-assessment of how card payments are handled on boringhousing.com. This is not a third-party certification.">
+<link rel="canonical" href="https://boringhousing.com/security/">
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:48px auto;padding:0 20px;line-height:1.5}</style>
+</head>
+<body>
+<h1>Security self-assessment (not a certification)</h1>
+<p><strong>This page is a self-assessment, not a certification.</strong> It is produced with our own checks. It is not a PCI DSS certification, not a “PCI compliant” badge, and not a claim that we are PCI Level 1. Stripe, which hosts our checkout, is a PCI Level 1 service provider.</p>
+<p>Last generated: <time datetime="2026-12-06">December 6, 2026 at 1:28 PM MST</time> · America/Vancouver</p>
+<h2>How card payments work</h2>
+<ul>
+<li>Card details are entered on Stripe’s hosted Checkout or Payment Links, never in a card form on this website, and they are not stored on our servers.</li>
+<li>The official “Powered by Stripe” badge is Stripe’s unmodified brand asset and links to <a href="https://stripe.com" rel="noopener noreferrer">stripe.com</a>. It does not mean Stripe endorses BoringHousing.</li>
+</ul>
+<p>GitHub Pages, which hosts this site, does not let us set HSTS or Content-Security-Policy headers from the repository. The badge and wording still apply. Report issues to <a href="mailto:theverybestcompany@gmail.com">theverybestcompany@gmail.com</a>. Please do not include card numbers.</p>
+<p><a href="/.well-known/security.txt">security.txt</a></p>
+</body>
+</html>

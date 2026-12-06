@@ -249,6 +249,12 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 #support .support-btns .btn.p{box-shadow:0 0 0 1px rgba(94,234,212,.35)}
 @media (max-width:860px){.gallery .g:last-child{grid-column:span 2}}
 @media (prefers-reduced-motion:reduce){.gallery .g img,.btn.dy,.sticky-dy{transition:none}}
+
+.stripe-pay-note{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .85rem;margin:.65rem 0 .4rem;font-size:.92em;line-height:1.4;max-width:36rem}
+.stripe-pay-note .stripe-badge{display:inline-block;line-height:0}
+.stripe-pay-note .stripe-badge img{display:block;height:26px;width:auto}
+.stripe-footer-line{opacity:.9;margin:0 0 .75rem;font-size:.92em}
+.stripe-footer-line a{color:inherit;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -589,7 +595,7 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <option value="1000">$1,000 / month</option>
 </select>
 </div>
-<div class="btns support-btns">
+<p class="stripe-pay-note"><a class="stripe-badge" href="https://stripe.com" target="_blank" rel="noopener noreferrer"><img src="/assets/stripe/powered-by-stripe-blurple.svg" alt="Powered by Stripe" width="150" height="34"></a> <span>Cards are entered on Stripe's secure checkout, never on our servers.</span></p><div class="btns support-btns">
 <a class="btn dy" data-stripe-btn href="https://buy.stripe.com/14A7sN9UYfhH8EpeN13Nm02?client_reference_id=needed-most__10" target="_blank" rel="noopener">Give monthly with card</a>
 <a class="btn p" data-stripe-once-btn href="https://donate.stripe.com/3cI14p1osfhH2g1bAP3Nm03?client_reference_id=needed-most__once" target="_blank" rel="noopener">Give once with card</a>
 </div>
@@ -620,7 +626,8 @@ Floor width (8 ft) and home size (2,000 sq ft) are our assumptions, not sourced 
 <span class="unhosted" title="No public BotBucks website is live yet">BotBucks</span>
 </nav>
 </div>
-<p class="fine">© 2026 BoringHousing.com. Home images are AI-generated illustrative concepts and are not photographs of built homes. Machinery photographs are of real equipment, credited above, and are not products of BoringHousing. No third-party logos are used on this site.</p>
+<p class="stripe-footer-line">Card payments are processed securely by Stripe; card details are never stored on this site. See our <a href="/security/">security self-assessment</a>.</p>
+<p class="fine">© 2026 BoringHousing.com. Home images are AI-generated illustrative concepts and are not photographs of built homes. Machinery photographs are of real equipment, credited above, and are not products of BoringHousing. No third-party logos are used on this site except the official Stripe checkout badge.</p>
 </div></footer>
 
 <button type="button" class="btn dy sticky-dy" id="stickyDy" data-open-dream aria-haspopup="dialog">Design yours now</button>
