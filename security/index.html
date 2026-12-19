@@ -6,9 +6,18 @@
 <title>Security self-assessment (not a certification) | BoringHousing</title>
 <meta name="description" content="A dated self-assessment of how card payments are handled on boringhousing.com. This is not a third-party certification.">
 <link rel="canonical" href="https://boringhousing.com/security/">
-<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:48px auto;padding:0 20px;line-height:1.5}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:48px auto;padding:0 20px;line-height:1.5}
+/* WM-943: bright green Kickstarter banner, static in page flow. Rollback: revert this commit. */
+.ks-top-cta{box-sizing:border-box;position:static;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;margin:8px auto 12px;padding:12px 14px;width:calc(100% - 16px);max-width:760px;min-height:64px;background:#05CE78;color:#062b16;border:3px solid #03401f;border-radius:14px;text-align:center;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.ks-top-cta:hover,.ks-top-cta:focus-visible{background:#2ee392;outline:3px solid #ffffff;outline-offset:2px}
+.ks-top-cta .ks-top-kicker{font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#062b16;line-height:1.2}
+.ks-top-cta .ks-top-main{font-size:24px;font-weight:900;line-height:1.2;color:#062b16;text-decoration:underline;text-underline-offset:3px}
+.ks-top-cta .ks-top-sub{font-size:17px;font-weight:700;line-height:1.25;color:#062b16}
+@media (max-width:420px){.ks-top-cta .ks-top-main{font-size:22px}.ks-top-cta .ks-top-sub{font-size:16px}}
+</style>
 </head>
 <body>
+<a class="ks-top-cta" href="https://www.kickstarter.com/projects/theverybestcompany/the-very-best-companys-kindness-horse-project" target="_blank" rel="noopener noreferrer" aria-label="See our Kickstarter campaign: The Very Best Company's Kindness Horse Project, live now (opens in a new tab)"><span class="ks-top-kicker">KICKSTARTER · LIVE NOW</span><span class="ks-top-main">See our Kickstarter campaign</span><span class="ks-top-sub">The Very Best Company's Kindness Horse Project</span></a>
 <h1>Security self-assessment (not a certification)</h1>
 <p><strong>This page is a self-assessment, not a certification.</strong> It is produced with our own checks. It is not a PCI DSS certification, not a “PCI compliant” badge, and not a claim that we are PCI Level 1. Stripe, which hosts our checkout, is a PCI Level 1 service provider.</p>
 <p>Last generated: <time datetime="2026-12-06">December 6, 2026 at 1:28 PM MST</time> · America/Vancouver</p>

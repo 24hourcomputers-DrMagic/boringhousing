@@ -10,5 +10,15 @@ body{min-height:100vh;display:grid;place-items:center;text-align:center;padding:
 h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(34px,6vw,60px);line-height:1.1;color:#f1f3f6;letter-spacing:-.015em}
 p{color:#8d949f;margin:16px auto 28px;max-width:44ch}
 a{display:inline-block;background:linear-gradient(135deg,#5eead4,#2dd4bf 55%,#14b8a6);color:#021311;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:15px 28px;border-radius:999px;text-decoration:none}
+
+/* WM-943: bright green Kickstarter banner, static in page flow. Rollback: revert this commit. */
+.ks-top-cta{box-sizing:border-box;position:static;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;margin:8px auto 12px;padding:12px 14px;width:calc(100% - 16px);max-width:760px;min-height:64px;background:#05CE78;color:#062b16;border:3px solid #03401f;border-radius:14px;text-align:center;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.ks-top-cta:hover,.ks-top-cta:focus-visible{background:#2ee392;outline:3px solid #ffffff;outline-offset:2px}
+.ks-top-cta .ks-top-kicker{font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#062b16;line-height:1.2}
+.ks-top-cta .ks-top-main{font-size:24px;font-weight:900;line-height:1.2;color:#062b16;text-decoration:underline;text-underline-offset:3px}
+.ks-top-cta .ks-top-sub{font-size:17px;font-weight:700;line-height:1.25;color:#062b16}
+@media (max-width:420px){.ks-top-cta .ks-top-main{font-size:22px}.ks-top-cta .ks-top-sub{font-size:16px}}
+a.ks-top-cta{background:#05CE78;color:#062b16;letter-spacing:normal;text-transform:none;padding:12px 14px;border-radius:14px;font-size:16px;display:flex}
+a.ks-top-cta:hover,a.ks-top-cta:focus-visible{background:#2ee392}
 </style></head>
-<body><main><div class="e">Error 404</div><h1>This passage doesn't lead anywhere, yet.</h1><p>The page you were looking for isn't here. The proposal for the first home below the surface is.</p><a href="/">Back to BoringHousing</a></main></body></html>
+<body><a class="ks-top-cta" href="https://www.kickstarter.com/projects/theverybestcompany/the-very-best-companys-kindness-horse-project" target="_blank" rel="noopener noreferrer" aria-label="See our Kickstarter campaign: The Very Best Company's Kindness Horse Project, live now (opens in a new tab)"><span class="ks-top-kicker">KICKSTARTER · LIVE NOW</span><span class="ks-top-main">See our Kickstarter campaign</span><span class="ks-top-sub">The Very Best Company's Kindness Horse Project</span></a><main><div class="e">Error 404</div><h1>This passage doesn't lead anywhere, yet.</h1><p>The page you were looking for isn't here. The proposal for the first home below the surface is.</p><a href="/">Back to BoringHousing</a></main></body></html>
