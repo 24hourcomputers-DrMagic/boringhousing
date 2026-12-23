@@ -264,6 +264,21 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 .ks-top-cta .ks-top-sub{font-size:17px;font-weight:700;line-height:1.25;color:#062b16}
 @media (max-width:420px){.ks-top-cta .ks-top-main{font-size:22px}.ks-top-cta .ks-top-sub{font-size:16px}}
 </style>
+<style id="bh-yt-css">
+.bh-yt-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 26px;border-radius:999px;background:#ffd400;color:#0a0a0b!important;font-weight:800;font-size:1.15rem;line-height:1.2;letter-spacing:.02em;text-transform:none;text-decoration:none;border:3px solid #fff;box-shadow:0 6px 22px rgba(0,0,0,.4);text-align:center}
+.bh-yt-btn:hover,.bh-yt-btn:focus-visible{background:#ffe566;color:#000!important;outline:3px solid #fff;outline-offset:3px}
+.bh-yt-sec{padding:44px 0}
+.bh-yt-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;background:#0b0d12;border:3px solid #ffd400;border-radius:22px;padding:18px;color:#fff}
+.bh-yt-thumb{position:relative;display:block;border-radius:16px;overflow:hidden;border:2px solid #fff;background:#000}
+.bh-yt-thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.bh-yt-thumb:focus-visible{outline:4px solid #ffd400;outline-offset:3px}
+.bh-yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#ffd400;color:#0a0a0b;display:grid;place-items:center;font-size:2.3rem;line-height:1;padding-left:6px;border:4px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.bh-yt-kicker{margin:0 0 8px;color:#ffd400;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.95rem}
+.bh-yt-card h2{margin:0 0 12px;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.15;color:#fff}
+.bh-yt-card p{margin:0 0 14px;font-size:1.12rem;line-height:1.5;color:#f4f6f8}
+.bh-yt-card .bh-yt-note{font-size:.98rem;color:#e6e8eb;margin-top:12px}
+@media (max-width:800px){.bh-yt-card{grid-template-columns:1fr;padding:14px}.bh-yt-btn{width:100%;font-size:1.1rem}}
+</style>
 </head>
 <body>
 <a class="ks-top-cta" href="https://www.kickstarter.com/projects/theverybestcompany/the-very-best-companys-kindness-horse-project" target="_blank" rel="noopener noreferrer" aria-label="See our Kickstarter campaign: The Very Best Company's Kindness Horse Project, live now (opens in a new tab)"><span class="ks-top-kicker">KICKSTARTER · LIVE NOW</span><span class="ks-top-main">See our Kickstarter campaign</span><span class="ks-top-sub">The Very Best Company's Kindness Horse Project</span></a>
@@ -280,7 +295,7 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 <div class="eyebrow">A proposal for the first pilot home</div>
 <h1>Beneath the earth, a new kind of paradise is waiting.</h1>
 <p class="lede">Sunlit sanctuaries carved into living stone. Luxurious, affordable, and built for the climate we actually face.</p>
-<div class="btns"><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a></div>
+<div class="btns"><a class="bh-yt-btn" href="https://youtu.be/cXFsyEVJezM" target="_blank" rel="noopener" aria-label="Watch the Boring Housing Hero Feature video on YouTube (opens in a new tab)">&#9654; Watch the Boring Housing video</a><button type="button" class="btn dy" data-open-dream>Design yours now</button><a class="btn g" href="#gallery">See the homes</a></div>
 <p class="micro">Describe your dream home. We'll send you an image of what it could look like within 24 hours. <a href="#support">Support this proposal &rarr;</a></p>
 </div>
 <div class="bento">
@@ -291,6 +306,20 @@ dialog#dreamModal::backdrop{background:rgba(5,6,7,.78);backdrop-filter:blur(4px)
 </div>
 <p class="wrap ai-note">Home images are AI-generated concepts, not photographs of built homes. Machinery photographs are real equipment, credited below.</p>
 </header>
+
+<section class="bh-yt-sec alt" id="boring-housing-video" aria-labelledby="bh-yt-h"><div class="wrap">
+<div class="bh-yt-card">
+<a class="bh-yt-thumb" href="https://youtu.be/cXFsyEVJezM" target="_blank" rel="noopener" aria-label="Play the Boring Housing Hero Feature video on YouTube (opens in a new tab)"><picture><source srcset="assets/art/boring-housing-hero-feature-cXFsyEVJezM.webp" type="image/webp"><img src="assets/art/boring-housing-hero-feature-cXFsyEVJezM.jpg" width="1280" height="720" alt="Thumbnail of the Boring Housing Hero Feature video: a sunlit earth-sheltered sanctuary with arched openings and an indoor pool." loading="lazy" decoding="async"></picture><span class="bh-yt-play" aria-hidden="true">&#9654;</span></a>
+<div>
+<p class="bh-yt-kicker">New video &middot; 6:35 &middot; YouTube</p>
+<h2 id="bh-yt-h">Boring Housing: Real-Physics Underground Sanctuary Hero Feature</h2>
+<p>Watch the new Boring Housing Hero Feature, now public on the DrMagic YouTube channel.</p>
+<a class="bh-yt-btn" href="https://youtu.be/cXFsyEVJezM" target="_blank" rel="noopener" aria-label="Watch the Boring Housing Hero Feature video on YouTube (opens in a new tab)">&#9654; Watch the Boring Housing video</a>
+<p class="bh-yt-note">These are concepts only, created by AI and Dr. Magic; dreams are not real products yet.</p>
+</div>
+</div>
+</div></section>
+
 
 <section id="dig" class="alt"><div class="wrap">
 <div class="eyebrow">How it begins</div>
